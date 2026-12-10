@@ -48,8 +48,10 @@ Sales by Segment, Top 10 Customers, Market-wise Table, Customer Profit
 Shipping Cost by Ship Mode, Orders by Priority, Delay by Market & Ship Mode
 
 ### 4️⃣ Product & Profitability
-Sales & Profit by Sub-Category, Profit Margin, Discount vs Profit, Top 10 Products
+Sales & Profit by Sub-Category, Profit Margin, Discount vs Profit, Top 10 Products 
 
+![Dashboard](<img width="1436" height="805" alt="Screenshot 2026-12-10 155859" src="https://github.com/user-attachments/assets/75b6f8a0-04cb-4116-b12d-fcc2a991ed05" />
+)
 ---
 
 ## 💡 Top 5 Business Insights
